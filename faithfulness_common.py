@@ -25,9 +25,11 @@ from data.ptbxl import load_ptbxl_dataset, ptbxl_split_indices, PREP_TAG
 DEVICE = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
 
 
-# read a comma-separated setting
+# read a comma-separated setting ("none" means empty)
 def env_list(name, default):
     v = os.environ.get(name)
+    if v and v.strip().lower() == "none":
+        return []
     return [x.strip() for x in v.split(",") if x.strip()] if v else list(default)
 
 
