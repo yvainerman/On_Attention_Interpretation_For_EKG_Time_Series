@@ -1,0 +1,1900 @@
+{
+  "test": "Jain & Wallace attention permutation, multi-label",
+  "mode": "normal",
+  "n_perm": 100,
+  "tvd_threshold": 0.1,
+  "distance": "Bernoulli TVD of the top label (tvd_top) and max over labels (tvd_max)",
+  "stat_format": "mean over seeds, sd_seeds, 95% bootstrap CI over test instances",
+  "results": [
+    {
+      "scheme": "diagnostic",
+      "model": "f-pt",
+      "kind": "flat",
+      "variant": "noenc",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.1055,
+        "sd_seeds": 0.0418,
+        "ci95": [
+          0.1004,
+          0.1118
+        ],
+        "per_seed": [
+          0.1224,
+          0.0795,
+          0.0797,
+          0.0744,
+          0.1717
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.455,
+        "sd_seeds": 0.1358,
+        "ci95": [
+          0.4461,
+          0.4641
+        ],
+        "per_seed": [
+          0.491,
+          0.2628,
+          0.54,
+          0.3772,
+          0.6042
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.4815,
+        "sd_seeds": 0.1255,
+        "ci95": [
+          0.4665,
+          0.4971
+        ],
+        "per_seed": [
+          0.4138,
+          0.5792,
+          0.55,
+          0.5723,
+          0.2919
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.3604,
+        "sd_seeds": 0.1497,
+        "ci95": [
+          0.3457,
+          0.3743
+        ],
+        "per_seed": [
+          0.2864,
+          0.5709,
+          0.2868,
+          0.4564,
+          0.2016
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.6248,
+        "sd_seeds": 0.1318,
+        "ci95": [
+          0.6127,
+          0.6372
+        ],
+        "per_seed": [
+          0.6831,
+          0.4346,
+          0.7005,
+          0.5466,
+          0.7593
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.1097
+    },
+    {
+      "scheme": "diagnostic",
+      "model": "f-lc",
+      "kind": "flat",
+      "variant": "conv",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.4378,
+        "sd_seeds": 0.199,
+        "ci95": [
+          0.3837,
+          0.4685
+        ],
+        "per_seed": [
+          0.5834,
+          0.2885,
+          0.5027,
+          0.1739,
+          0.6405
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.6071,
+        "sd_seeds": 0.1798,
+        "ci95": [
+          0.5958,
+          0.6156
+        ],
+        "per_seed": [
+          0.756,
+          0.6024,
+          0.6723,
+          0.3014,
+          0.7037
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.225,
+        "sd_seeds": 0.096,
+        "ci95": [
+          0.2124,
+          0.2379
+        ],
+        "per_seed": [
+          0.3304,
+          0.2502,
+          0.1844,
+          0.2785,
+          0.0816
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.1732,
+        "sd_seeds": 0.1941,
+        "ci95": [
+          0.1655,
+          0.1804
+        ],
+        "per_seed": [
+          0.0584,
+          0.1242,
+          0.0728,
+          0.5176,
+          0.0931
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.7839,
+        "sd_seeds": 0.1655,
+        "ci95": [
+          0.7775,
+          0.7901
+        ],
+        "per_seed": [
+          0.9153,
+          0.791,
+          0.8552,
+          0.4986,
+          0.8593
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 1.0,
+      "median_tvd_top_maxattn_gt_0.5": 0.1084
+    },
+    {
+      "scheme": "diagnostic",
+      "model": "f-gl",
+      "kind": "flat",
+      "variant": "bilstm",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.066,
+        "sd_seeds": 0.058,
+        "ci95": [
+          0.0615,
+          0.0692
+        ],
+        "per_seed": [
+          0.0672,
+          0.1659,
+          0.0357,
+          0.0251,
+          0.036
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.1961,
+        "sd_seeds": 0.1123,
+        "ci95": [
+          0.1929,
+          0.1991
+        ],
+        "per_seed": [
+          0.2315,
+          0.3783,
+          0.1214,
+          0.1353,
+          0.1141
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.7594,
+        "sd_seeds": 0.2285,
+        "ci95": [
+          0.7501,
+          0.7689
+        ],
+        "per_seed": [
+          0.6742,
+          0.3957,
+          0.9064,
+          0.9439,
+          0.8767
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.7208,
+        "sd_seeds": 0.1735,
+        "ci95": [
+          0.7114,
+          0.7311
+        ],
+        "per_seed": [
+          0.702,
+          0.4259,
+          0.8341,
+          0.81,
+          0.8318
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.2869,
+        "sd_seeds": 0.1635,
+        "ci95": [
+          0.2779,
+          0.295
+        ],
+        "per_seed": [
+          0.3151,
+          0.5609,
+          0.1776,
+          0.2059,
+          0.1752
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.0,
+      "median_tvd_top_maxattn_gt_0.5": null
+    },
+    {
+      "scheme": "diagnostic",
+      "model": "h-lc-pt",
+      "kind": "hier",
+      "variant": "noenc",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0027,
+        "sd_seeds": 0.0004,
+        "ci95": [
+          0.0024,
+          0.003
+        ],
+        "per_seed": [
+          0.003,
+          0.0027,
+          0.0027,
+          0.0021,
+          0.0029
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0132,
+        "sd_seeds": 0.0023,
+        "ci95": [
+          0.0124,
+          0.0141
+        ],
+        "per_seed": [
+          0.0111,
+          0.0141,
+          0.0142,
+          0.0107,
+          0.016
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.9358,
+        "sd_seeds": 0.0073,
+        "ci95": [
+          0.9269,
+          0.9452
+        ],
+        "per_seed": [
+          0.9439,
+          0.943,
+          0.9337,
+          0.9277,
+          0.9305
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.8943,
+        "sd_seeds": 0.0083,
+        "ci95": [
+          0.8841,
+          0.9037
+        ],
+        "per_seed": [
+          0.905,
+          0.8976,
+          0.8925,
+          0.8943,
+          0.8823
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.1037,
+        "sd_seeds": 0.0088,
+        "ci95": [
+          0.0953,
+          0.1132
+        ],
+        "per_seed": [
+          0.0921,
+          0.1002,
+          0.1061,
+          0.1039,
+          0.1163
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.0564
+    },
+    {
+      "scheme": "diagnostic",
+      "model": "h-lc-lc",
+      "kind": "hier",
+      "variant": "conv",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0018,
+        "sd_seeds": 0.0007,
+        "ci95": [
+          0.0016,
+          0.002
+        ],
+        "per_seed": [
+          0.0016,
+          0.0029,
+          0.0017,
+          0.0014,
+          0.0013
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0053,
+        "sd_seeds": 0.0019,
+        "ci95": [
+          0.0048,
+          0.0057
+        ],
+        "per_seed": [
+          0.0055,
+          0.0084,
+          0.0051,
+          0.0036,
+          0.0037
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.969,
+        "sd_seeds": 0.0061,
+        "ci95": [
+          0.9627,
+          0.9751
+        ],
+        "per_seed": [
+          0.9615,
+          0.968,
+          0.9662,
+          0.9717,
+          0.9778
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.9588,
+        "sd_seeds": 0.0061,
+        "ci95": [
+          0.953,
+          0.9647
+        ],
+        "per_seed": [
+          0.9523,
+          0.9555,
+          0.9588,
+          0.9588,
+          0.9685
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.0423,
+        "sd_seeds": 0.0051,
+        "ci95": [
+          0.037,
+          0.0476
+        ],
+        "per_seed": [
+          0.048,
+          0.0454,
+          0.0435,
+          0.0391,
+          0.0353
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 4.0,
+      "median_tvd_top_maxattn_gt_0.5": 0.1669
+    },
+    {
+      "scheme": "diagnostic",
+      "model": "h-lc-gl",
+      "kind": "hier",
+      "variant": "bilstm_cnn",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0051,
+        "sd_seeds": 0.0018,
+        "ci95": [
+          0.0048,
+          0.0056
+        ],
+        "per_seed": [
+          0.0042,
+          0.008,
+          0.004,
+          0.0038,
+          0.0058
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0119,
+        "sd_seeds": 0.0048,
+        "ci95": [
+          0.0112,
+          0.0127
+        ],
+        "per_seed": [
+          0.0106,
+          0.0196,
+          0.0081,
+          0.0083,
+          0.0129
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.9691,
+        "sd_seeds": 0.0064,
+        "ci95": [
+          0.9632,
+          0.9745
+        ],
+        "per_seed": [
+          0.9731,
+          0.9625,
+          0.9778,
+          0.9685,
+          0.9639
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.9611,
+        "sd_seeds": 0.0113,
+        "ci95": [
+          0.956,
+          0.9657
+        ],
+        "per_seed": [
+          0.9601,
+          0.943,
+          0.9736,
+          0.9652,
+          0.9634
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.0427,
+        "sd_seeds": 0.0129,
+        "ci95": [
+          0.0385,
+          0.0475
+        ],
+        "per_seed": [
+          0.0408,
+          0.064,
+          0.0295,
+          0.0369,
+          0.0425
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 17.4,
+      "median_tvd_top_maxattn_gt_0.5": 0.0647
+    },
+    {
+      "scheme": "diagnostic",
+      "model": "h-gl-gl",
+      "kind": "hier",
+      "variant": "bilstm_full",
+      "n": 2158,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0025,
+        "sd_seeds": 0.0006,
+        "ci95": [
+          0.0024,
+          0.0028
+        ],
+        "per_seed": [
+          0.0035,
+          0.002,
+          0.0023,
+          0.0023,
+          0.0025
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0113,
+        "sd_seeds": 0.0016,
+        "ci95": [
+          0.0107,
+          0.0122
+        ],
+        "per_seed": [
+          0.0131,
+          0.0091,
+          0.0105,
+          0.0116,
+          0.0124
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.975,
+        "sd_seeds": 0.0017,
+        "ci95": [
+          0.9697,
+          0.9801
+        ],
+        "per_seed": [
+          0.9754,
+          0.9736,
+          0.9731,
+          0.9754,
+          0.9773
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.9416,
+        "sd_seeds": 0.0066,
+        "ci95": [
+          0.9353,
+          0.9477
+        ],
+        "per_seed": [
+          0.9444,
+          0.9365,
+          0.9467,
+          0.9476,
+          0.9328
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.0604,
+        "sd_seeds": 0.0043,
+        "ci95": [
+          0.0551,
+          0.0663
+        ],
+        "per_seed": [
+          0.057,
+          0.063,
+          0.0579,
+          0.0575,
+          0.0668
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 3.4,
+      "median_tvd_top_maxattn_gt_0.5": 0.0134
+    },
+    {
+      "scheme": "rhythm",
+      "model": "f-pt",
+      "kind": "flat",
+      "variant": "noenc",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.2703,
+        "sd_seeds": 0.2008,
+        "ci95": [
+          0.2662,
+          0.2741
+        ],
+        "per_seed": [
+          0.1469,
+          0.3344,
+          0.2366,
+          0.0554,
+          0.5779
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.6003,
+        "sd_seeds": 0.2665,
+        "ci95": [
+          0.5952,
+          0.6061
+        ],
+        "per_seed": [
+          0.3342,
+          0.807,
+          0.3111,
+          0.6603,
+          0.8889
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.2319,
+        "sd_seeds": 0.299,
+        "ci95": [
+          0.2255,
+          0.2379
+        ],
+        "per_seed": [
+          0.2839,
+          0.0431,
+          0.0531,
+          0.7343,
+          0.045
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.3992,
+        "sd_seeds": 0.3594,
+        "ci95": [
+          0.3906,
+          0.4073
+        ],
+        "per_seed": [
+          0.7334,
+          0.0761,
+          0.8214,
+          0.3021,
+          0.0632
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.6005,
+        "sd_seeds": 0.2598,
+        "ci95": [
+          0.5944,
+          0.607
+        ],
+        "per_seed": [
+          0.3829,
+          0.7858,
+          0.2869,
+          0.6504,
+          0.8963
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.1083
+    },
+    {
+      "scheme": "rhythm",
+      "model": "f-lc",
+      "kind": "flat",
+      "variant": "conv",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0534,
+        "sd_seeds": 0.0526,
+        "ci95": [
+          0.051,
+          0.0561
+        ],
+        "per_seed": [
+          0.0289,
+          0.0284,
+          0.1474,
+          0.0337,
+          0.0286
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.3483,
+        "sd_seeds": 0.2903,
+        "ci95": [
+          0.3403,
+          0.3611
+        ],
+        "per_seed": [
+          0.1912,
+          0.8207,
+          0.3281,
+          0.3514,
+          0.0502
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.6246,
+        "sd_seeds": 0.197,
+        "ci95": [
+          0.6092,
+          0.6393
+        ],
+        "per_seed": [
+          0.7243,
+          0.7324,
+          0.2733,
+          0.6984,
+          0.6946
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.5993,
+        "sd_seeds": 0.2734,
+        "ci95": [
+          0.5859,
+          0.6112
+        ],
+        "per_seed": [
+          0.7516,
+          0.1393,
+          0.6951,
+          0.5778,
+          0.8329
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.4374,
+        "sd_seeds": 0.1886,
+        "ci95": [
+          0.4272,
+          0.4486
+        ],
+        "per_seed": [
+          0.3469,
+          0.706,
+          0.4252,
+          0.5093,
+          0.1995
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.0,
+      "median_tvd_top_maxattn_gt_0.5": null
+    },
+    {
+      "scheme": "rhythm",
+      "model": "f-gl",
+      "kind": "flat",
+      "variant": "bilstm",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.123,
+        "sd_seeds": 0.0435,
+        "ci95": [
+          0.1212,
+          0.1251
+        ],
+        "per_seed": [
+          0.1347,
+          0.0968,
+          0.1388,
+          0.1792,
+          0.0652
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.2599,
+        "sd_seeds": 0.019,
+        "ci95": [
+          0.2539,
+          0.2665
+        ],
+        "per_seed": [
+          0.2624,
+          0.2861,
+          0.2629,
+          0.255,
+          0.2331
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.3718,
+        "sd_seeds": 0.2753,
+        "ci95": [
+          0.3615,
+          0.3828
+        ],
+        "per_seed": [
+          0.2317,
+          0.529,
+          0.2341,
+          0.091,
+          0.7731
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.7347,
+        "sd_seeds": 0.029,
+        "ci95": [
+          0.7196,
+          0.7509
+        ],
+        "per_seed": [
+          0.7224,
+          0.7492,
+          0.6893,
+          0.7539,
+          0.7587
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.3101,
+        "sd_seeds": 0.023,
+        "ci95": [
+          0.2986,
+          0.322
+        ],
+        "per_seed": [
+          0.3346,
+          0.3204,
+          0.323,
+          0.2943,
+          0.2784
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 46.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.3228
+    },
+    {
+      "scheme": "rhythm",
+      "model": "h-lc-pt",
+      "kind": "hier",
+      "variant": "noenc",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0025,
+        "sd_seeds": 0.0011,
+        "ci95": [
+          0.0023,
+          0.0029
+        ],
+        "per_seed": [
+          0.0038,
+          0.0009,
+          0.0028,
+          0.0029,
+          0.0022
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0086,
+        "sd_seeds": 0.0037,
+        "ci95": [
+          0.0078,
+          0.0096
+        ],
+        "per_seed": [
+          0.0103,
+          0.0029,
+          0.013,
+          0.008,
+          0.0089
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.8774,
+        "sd_seeds": 0.0098,
+        "ci95": [
+          0.8654,
+          0.8881
+        ],
+        "per_seed": [
+          0.865,
+          0.8909,
+          0.8712,
+          0.8789,
+          0.8808
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.8873,
+        "sd_seeds": 0.016,
+        "ci95": [
+          0.8769,
+          0.8973
+        ],
+        "per_seed": [
+          0.8741,
+          0.9148,
+          0.8832,
+          0.8789,
+          0.8856
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.1084,
+        "sd_seeds": 0.0159,
+        "ci95": [
+          0.0993,
+          0.1179
+        ],
+        "per_seed": [
+          0.1196,
+          0.0808,
+          0.1138,
+          0.1177,
+          0.1103
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 1.4,
+      "median_tvd_top_maxattn_gt_0.5": 0.8116
+    },
+    {
+      "scheme": "rhythm",
+      "model": "h-lc-lc",
+      "kind": "hier",
+      "variant": "conv",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0113,
+        "sd_seeds": 0.0036,
+        "ci95": [
+          0.0106,
+          0.012
+        ],
+        "per_seed": [
+          0.0068,
+          0.013,
+          0.0163,
+          0.0104,
+          0.0099
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0353,
+        "sd_seeds": 0.0134,
+        "ci95": [
+          0.0337,
+          0.0373
+        ],
+        "per_seed": [
+          0.0169,
+          0.0353,
+          0.0369,
+          0.0546,
+          0.0327
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.8407,
+        "sd_seeds": 0.0275,
+        "ci95": [
+          0.8258,
+          0.8541
+        ],
+        "per_seed": [
+          0.8358,
+          0.8286,
+          0.8056,
+          0.8784,
+          0.855
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.8842,
+        "sd_seeds": 0.0168,
+        "ci95": [
+          0.8728,
+          0.8946
+        ],
+        "per_seed": [
+          0.8727,
+          0.8899,
+          0.8631,
+          0.9067,
+          0.8885
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.1124,
+        "sd_seeds": 0.0167,
+        "ci95": [
+          0.1033,
+          0.1229
+        ],
+        "per_seed": [
+          0.1191,
+          0.11,
+          0.1352,
+          0.0893,
+          0.1085
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 132.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.4115
+    },
+    {
+      "scheme": "rhythm",
+      "model": "h-lc-gl",
+      "kind": "hier",
+      "variant": "bilstm_cnn",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0214,
+        "sd_seeds": 0.0106,
+        "ci95": [
+          0.0206,
+          0.0223
+        ],
+        "per_seed": [
+          0.0113,
+          0.0151,
+          0.0375,
+          0.0265,
+          0.0166
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0698,
+        "sd_seeds": 0.0145,
+        "ci95": [
+          0.0667,
+          0.0735
+        ],
+        "per_seed": [
+          0.0534,
+          0.0718,
+          0.0874,
+          0.0794,
+          0.0571
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.8325,
+        "sd_seeds": 0.0092,
+        "ci95": [
+          0.8206,
+          0.8451
+        ],
+        "per_seed": [
+          0.8281,
+          0.8286,
+          0.8234,
+          0.8473,
+          0.8348
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.7957,
+        "sd_seeds": 0.0328,
+        "ci95": [
+          0.7832,
+          0.8078
+        ],
+        "per_seed": [
+          0.7827,
+          0.7463,
+          0.8229,
+          0.8004,
+          0.8262
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.2,
+        "sd_seeds": 0.0278,
+        "ci95": [
+          0.1897,
+          0.2115
+        ],
+        "per_seed": [
+          0.21,
+          0.2418,
+          0.1771,
+          0.198,
+          0.1731
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 290.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.1468
+    },
+    {
+      "scheme": "rhythm",
+      "model": "h-gl-gl",
+      "kind": "hier",
+      "variant": "bilstm_full",
+      "n": 2089,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0054,
+        "sd_seeds": 0.0029,
+        "ci95": [
+          0.0051,
+          0.0057
+        ],
+        "per_seed": [
+          0.0097,
+          0.0034,
+          0.0056,
+          0.0021,
+          0.0062
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0146,
+        "sd_seeds": 0.005,
+        "ci95": [
+          0.0139,
+          0.0156
+        ],
+        "per_seed": [
+          0.0227,
+          0.0123,
+          0.0147,
+          0.0093,
+          0.0142
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.9209,
+        "sd_seeds": 0.0324,
+        "ci95": [
+          0.9125,
+          0.929
+        ],
+        "per_seed": [
+          0.8708,
+          0.9445,
+          0.9114,
+          0.9531,
+          0.9248
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.9462,
+        "sd_seeds": 0.0135,
+        "ci95": [
+          0.9394,
+          0.9527
+        ],
+        "per_seed": [
+          0.9253,
+          0.9507,
+          0.9435,
+          0.9622,
+          0.9493
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.0526,
+        "sd_seeds": 0.0139,
+        "ci95": [
+          0.0469,
+          0.0588
+        ],
+        "per_seed": [
+          0.0742,
+          0.047,
+          0.0568,
+          0.0372,
+          0.0476
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 73.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.2076
+    },
+    {
+      "scheme": "form",
+      "model": "f-pt",
+      "kind": "flat",
+      "variant": "noenc",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.2729,
+        "sd_seeds": 0.0612,
+        "ci95": [
+          0.256,
+          0.2913
+        ],
+        "per_seed": [
+          0.2535,
+          0.2023,
+          0.2664,
+          0.3708,
+          0.2716
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.4677,
+        "sd_seeds": 0.0231,
+        "ci95": [
+          0.4564,
+          0.478
+        ],
+        "per_seed": [
+          0.4383,
+          0.4911,
+          0.4507,
+          0.4702,
+          0.4882
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.2152,
+        "sd_seeds": 0.0584,
+        "ci95": [
+          0.1993,
+          0.2322
+        ],
+        "per_seed": [
+          0.1998,
+          0.2836,
+          0.2687,
+          0.1711,
+          0.1527
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.0944,
+        "sd_seeds": 0.0277,
+        "ci95": [
+          0.0824,
+          0.1061
+        ],
+        "per_seed": [
+          0.1309,
+          0.0586,
+          0.0861,
+          0.1114,
+          0.085
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.8828,
+        "sd_seeds": 0.0166,
+        "ci95": [
+          0.8727,
+          0.8932
+        ],
+        "per_seed": [
+          0.8577,
+          0.8998,
+          0.8931,
+          0.8754,
+          0.8877
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.0,
+      "median_tvd_top_maxattn_gt_0.5": null
+    },
+    {
+      "scheme": "form",
+      "model": "f-lc",
+      "kind": "flat",
+      "variant": "conv",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.5155,
+        "sd_seeds": 0.1232,
+        "ci95": [
+          0.5032,
+          0.5308
+        ],
+        "per_seed": [
+          0.3005,
+          0.5223,
+          0.5863,
+          0.5841,
+          0.5841
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.7546,
+        "sd_seeds": 0.1433,
+        "ci95": [
+          0.7475,
+          0.7622
+        ],
+        "per_seed": [
+          0.5135,
+          0.8433,
+          0.7392,
+          0.8082,
+          0.8687
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.1307,
+        "sd_seeds": 0.0334,
+        "ci95": [
+          0.1132,
+          0.1474
+        ],
+        "per_seed": [
+          0.155,
+          0.0746,
+          0.1538,
+          0.1435,
+          0.1263
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.0567,
+        "sd_seeds": 0.0587,
+        "ci95": [
+          0.0482,
+          0.065
+        ],
+        "per_seed": [
+          0.1424,
+          0.008,
+          0.085,
+          0.0482,
+          0.0
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.9202,
+        "sd_seeds": 0.0577,
+        "ci95": [
+          0.9128,
+          0.9275
+        ],
+        "per_seed": [
+          0.8336,
+          0.9617,
+          0.895,
+          0.9335,
+          0.9774
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.0,
+      "median_tvd_top_maxattn_gt_0.5": null
+    },
+    {
+      "scheme": "form",
+      "model": "f-gl",
+      "kind": "flat",
+      "variant": "bilstm",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0589,
+        "sd_seeds": 0.005,
+        "ci95": [
+          0.0555,
+          0.0621
+        ],
+        "per_seed": [
+          0.0547,
+          0.0564,
+          0.0546,
+          0.0647,
+          0.0639
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.2938,
+        "sd_seeds": 0.0197,
+        "ci95": [
+          0.2865,
+          0.3006
+        ],
+        "per_seed": [
+          0.3227,
+          0.2788,
+          0.3048,
+          0.2755,
+          0.287
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.7111,
+        "sd_seeds": 0.0198,
+        "ci95": [
+          0.6886,
+          0.7313
+        ],
+        "per_seed": [
+          0.7141,
+          0.7153,
+          0.7405,
+          0.6912,
+          0.6946
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.2935,
+        "sd_seeds": 0.0109,
+        "ci95": [
+          0.2732,
+          0.3105
+        ],
+        "per_seed": [
+          0.2893,
+          0.2905,
+          0.3065,
+          0.279,
+          0.302
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.679,
+        "sd_seeds": 0.0127,
+        "ci95": [
+          0.6646,
+          0.6958
+        ],
+        "per_seed": [
+          0.6859,
+          0.6648,
+          0.678,
+          0.6964,
+          0.6696
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 0.0,
+      "median_tvd_top_maxattn_gt_0.5": null
+    },
+    {
+      "scheme": "form",
+      "model": "h-lc-pt",
+      "kind": "hier",
+      "variant": "noenc",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0262,
+        "sd_seeds": 0.0111,
+        "ci95": [
+          0.0232,
+          0.029
+        ],
+        "per_seed": [
+          0.0166,
+          0.0426,
+          0.0271,
+          0.0152,
+          0.0294
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0727,
+        "sd_seeds": 0.0329,
+        "ci95": [
+          0.067,
+          0.0785
+        ],
+        "per_seed": [
+          0.0573,
+          0.1262,
+          0.0718,
+          0.0376,
+          0.0705
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.7991,
+        "sd_seeds": 0.0761,
+        "ci95": [
+          0.7793,
+          0.8179
+        ],
+        "per_seed": [
+          0.8829,
+          0.69,
+          0.7933,
+          0.8576,
+          0.7715
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.6932,
+        "sd_seeds": 0.0826,
+        "ci95": [
+          0.6726,
+          0.7123
+        ],
+        "per_seed": [
+          0.7555,
+          0.5649,
+          0.6728,
+          0.7738,
+          0.6992
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.295,
+        "sd_seeds": 0.0776,
+        "ci95": [
+          0.2782,
+          0.3131
+        ],
+        "per_seed": [
+          0.2442,
+          0.4147,
+          0.3102,
+          0.2117,
+          0.2943
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 2.0,
+      "median_tvd_top_maxattn_gt_0.5": 0.4213
+    },
+    {
+      "scheme": "form",
+      "model": "h-lc-lc",
+      "kind": "hier",
+      "variant": "conv",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0255,
+        "sd_seeds": 0.0053,
+        "ci95": [
+          0.0233,
+          0.028
+        ],
+        "per_seed": [
+          0.0186,
+          0.0297,
+          0.0211,
+          0.0279,
+          0.0301
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0604,
+        "sd_seeds": 0.0119,
+        "ci95": [
+          0.0562,
+          0.0654
+        ],
+        "per_seed": [
+          0.0469,
+          0.0744,
+          0.0495,
+          0.0686,
+          0.0624
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.7982,
+        "sd_seeds": 0.0281,
+        "ci95": [
+          0.7747,
+          0.8216
+        ],
+        "per_seed": [
+          0.8358,
+          0.7704,
+          0.8117,
+          0.7704,
+          0.8025
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.6863,
+        "sd_seeds": 0.0292,
+        "ci95": [
+          0.662,
+          0.7095
+        ],
+        "per_seed": [
+          0.7256,
+          0.6613,
+          0.7049,
+          0.6831,
+          0.6567
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.3053,
+        "sd_seeds": 0.025,
+        "ci95": [
+          0.285,
+          0.3274
+        ],
+        "per_seed": [
+          0.2714,
+          0.3239,
+          0.2895,
+          0.3092,
+          0.3324
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 128.2,
+      "median_tvd_top_maxattn_gt_0.5": 0.8725
+    },
+    {
+      "scheme": "form",
+      "model": "h-lc-gl",
+      "kind": "hier",
+      "variant": "bilstm_cnn",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0205,
+        "sd_seeds": 0.0046,
+        "ci95": [
+          0.0192,
+          0.0221
+        ],
+        "per_seed": [
+          0.0155,
+          0.0195,
+          0.0273,
+          0.0176,
+          0.0225
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.1154,
+        "sd_seeds": 0.0213,
+        "ci95": [
+          0.1103,
+          0.1212
+        ],
+        "per_seed": [
+          0.0857,
+          0.1116,
+          0.1314,
+          0.108,
+          0.1402
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.8576,
+        "sd_seeds": 0.0366,
+        "ci95": [
+          0.8413,
+          0.8739
+        ],
+        "per_seed": [
+          0.9116,
+          0.8634,
+          0.8094,
+          0.8542,
+          0.8496
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.5313,
+        "sd_seeds": 0.0415,
+        "ci95": [
+          0.5111,
+          0.5525
+        ],
+        "per_seed": [
+          0.6039,
+          0.5144,
+          0.5212,
+          0.5189,
+          0.4983
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.4456,
+        "sd_seeds": 0.0371,
+        "ci95": [
+          0.4287,
+          0.4613
+        ],
+        "per_seed": [
+          0.3806,
+          0.4526,
+          0.4624,
+          0.4595,
+          0.4728
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 223.6,
+      "median_tvd_top_maxattn_gt_0.5": 0.0676
+    },
+    {
+      "scheme": "form",
+      "model": "h-gl-gl",
+      "kind": "hier",
+      "variant": "bilstm_full",
+      "n": 871,
+      "n_seeds": 5,
+      "median_tvd_top": {
+        "mean": 0.0057,
+        "sd_seeds": 0.0024,
+        "ci95": [
+          0.0053,
+          0.0062
+        ],
+        "per_seed": [
+          0.0056,
+          0.0062,
+          0.0036,
+          0.0094,
+          0.0037
+        ],
+        "n_seeds": 5
+      },
+      "median_tvd_max": {
+        "mean": 0.0159,
+        "sd_seeds": 0.0062,
+        "ci95": [
+          0.0147,
+          0.0171
+        ],
+        "per_seed": [
+          0.0152,
+          0.0187,
+          0.0099,
+          0.025,
+          0.0109
+        ],
+        "n_seeds": 5
+      },
+      "inv_tvd": {
+        "mean": 0.901,
+        "sd_seeds": 0.0243,
+        "ci95": [
+          0.8845,
+          0.9176
+        ],
+        "per_seed": [
+          0.8978,
+          0.9185,
+          0.8599,
+          0.9162,
+          0.9127
+        ],
+        "n_seeds": 5
+      },
+      "inv_set": {
+        "mean": 0.8572,
+        "sd_seeds": 0.0192,
+        "ci95": [
+          0.8402,
+          0.8735
+        ],
+        "per_seed": [
+          0.8622,
+          0.8519,
+          0.8278,
+          0.8645,
+          0.8794
+        ],
+        "n_seeds": 5
+      },
+      "mean_set_change_rate": {
+        "mean": 0.1407,
+        "sd_seeds": 0.0157,
+        "ci95": [
+          0.127,
+          0.1551
+        ],
+        "per_seed": [
+          0.1379,
+          0.1431,
+          0.1634,
+          0.1396,
+          0.1193
+        ],
+        "n_seeds": 5
+      },
+      "n_maxattn_gt_0.5": 25.4,
+      "median_tvd_top_maxattn_gt_0.5": 0.6805
+    }
+  ]
+}

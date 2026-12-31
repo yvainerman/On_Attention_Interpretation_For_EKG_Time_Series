@@ -66,6 +66,7 @@ To redo the hyperparameter search, use `tune_flat_seq.py` and `tune_hierarchical
 Results are saved in `attention_tests/` and `test_results/`.
 
 The numbers behind Tables 1, 2 and 4-10 are in `results/` (five seeds): one summary file per test, and the performance files `*_test.json`.
+The P1 and P2 results for each test recording are in `attention_tests/`, so Figures 2 and 3 can be drawn without training.
 
 **On a SLURM cluster**, the same steps are in `slurm/`. Change the partition and GPU names to match your cluster, set `ECG_DATA_ROOT`, and run from the main folder:
 
